@@ -1,0 +1,14 @@
+{
+  "name": "thriftyy",
+  "version": "1.0.0",
+  "description": "Thriftyy – A modern clothing rental platform",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\"",
+    "seed": "cd server && node seed/seedData.js",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
