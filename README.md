@@ -262,6 +262,12 @@ All routes are prefixed with `/api`.
 - **Style**: Modern minimalist, MetaMask-inspired enterprise UI
 - **Animations**: 3D CSS Carousel, Framer Motion transitions, staggered card reveals
 
+## Video Demonstration:-
+https://drive.google.com/file/d/10d09BTBRKQ3pGO9rEz4t9sEG3CPsUUxz/view?usp=sharing
+
+## Code Demonstration:-
+https://drive.google.com/drive/folders/1NwLlyh8mbJGsg5NOuuzFWtdSj0rdpLh7?usp=sharing
+
 ---
 
 ## 📝 License
